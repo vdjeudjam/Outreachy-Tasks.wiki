@@ -1,0 +1,2 @@
+Write a reference page for each property and method, adapting the code sample of the relevant interface for displaying the usage of the specific entity.
+Adapt the SVG tutorial to the newly written reference documentation.
