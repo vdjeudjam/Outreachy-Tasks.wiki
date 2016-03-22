@@ -7,6 +7,7 @@ _Internet presence (e.g. web page, blog, portfolio, GitHub, Twitter, LinkedIn li
 * Github - [myGitHub](https://github.com/vdjeudjam)  
 * LinkedIn - [myLinkedIn](https://www.linkedin.com/in/verane-djeudjam-421b3891?trk=nav_responsive_tab_profile)  
 * Twitter - [myTwitter](https://twitter.com/dverane)  
+
 _Location (city, state/province, and country):_ YAOUNDE, CENTER region, CAMEROUN  
 
 # 0. BIBLIOGRAPHY  
@@ -54,10 +55,11 @@ The project will unfold as thus:
 * April 22 - May 22 : Knowing the Mozilla in general and Writers' in particular communities
 * May 23 - August 23 : Documenting the SVG interfaces, writing sample code and reviewing the documentations  
   1. Monday - Friday: 7hrs/day (2pm to 9pm)  
-  2. Saturday: 5hrs (8am to 1pm)
+  2. Saturday: 5hrs (8am to 1pm)  
 **NB:** Time is UTC+1  
 
-PArticipa
+Participating to the Outreachy program through this project will help me polish my technical writing as well as improve my JavaScript skills. I will be brought to interact with writers world wide and the best at Mozilla thus gaining more guidelines and support.  
+
 As part of the FOSS OPW internship, I will write report about my progress every two weeks, what I learned and what I plan to accomplish in the following week. I will commit to send interesting results to my mentor and other people involved. I will use IRC, Hangout or Skype, for help during the project.  
 
 _Will you have any other time commitments, such as school work, exams, research, another job, planned vacation, etc., between May 23 and August 23, 2016? Please provide exact dates for these commitments and the number of hours a week these commitments take._  
