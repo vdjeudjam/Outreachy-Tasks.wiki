@@ -34,10 +34,10 @@ My experience  with Mozilla products is mainly limited to usage experience. I ha
 
 _Please describe your experience with any other FOSS projects as a user and as a contributor:_  
 I have used other FOSS projects as: OpenStack, Xen, Qemu, OpenShift, Git and many more.
-- OpenStack, Xen and Qemu. I used these tools combined in my final year project work entitled: Deployment of a private cloud using OSS. I learned during this work that the power behind FOSS projects lies in the community and contributors. I also hard experience interacting with other users world wide through the community portals and blogs.
+- OpenStack, Xen and Qemu. I used these tools combined in my final year project work entitled: Deployment of a private cloud using OSS. I learned during this work that the power behind FOSS projects lies in the community and contributors. I also had experience interacting with other users world wide through the community portals and blogs.
 
 _Please describe any relevant projects that you have worked on previously and what knowledge you gained from working on them (include links):_  
-The most recent project i worked on consisted in standardizing Internet usage policies for company sites. This project ran through three phases: AS-IS assessment phase, Data analysis phase, Standards development. The AS-IS phase consisted in gathering data relevant to the site usages, this was done using Internet traffic analyser tools and through questionnaires/forms. Then had to analyse the data gathered to build up graphs for the different flow types and applications. Finally had to bring up some recommendations for the Internet usage that satisfy the company business objectives. This project implied broard research, brainstorming, documenting results which at the end added to my knowledge.
+The most recent project i worked on consisted in standardizing Internet usage policies for company sites. This project ran through three phases: AS-IS assessment phase, Data analysis phase, Standards development. The AS-IS phase consisted in gathering data relevant to the site usages, this was done using Internet traffic analyser tools: **Cisco NetFLow version 9, SolarWinds NetFlow Traffic Analyzer and Netflow Monitor** and through questionnaires/forms. **VMWare Workstation 10, debian 8 VM, IOU Web (IOS on Unix) and Cisco IOS** where used to test the deployment and configurations to be done in the production environment. Then had to analyse the data gathered to build up graphs for the different flow types and applications. Finally had to bring up some recommendations for the Internet usage that satisfy the company business objectives. This project implied broard research, brainstorming, documenting results which at the end added to my knowledge.
 
 # 2. Project and Schedule
 _What project(s) are you interested in (these can be in the same or different organizations)?_  
@@ -46,15 +46,18 @@ SVG Reference Documentation - Mozilla
 _Who is a possible mentor for the project you are most interested in?_  
 JEAN-YVES PERRIER   
 
-The project is will unfold as thus:  
-* At most 2 meetings per week (Mondays and Thursdays) will be held with the rest of the Writers team this to have a complete work experience.
-* Documenting an iterface can take between 6-20 h depending on the complexity of the interface (number of methods and properties)
-* A complete list of interfaces to be documented will be provided well before the kick-off (May 23, 2016) this will help have a complete walk throught the project.
+The project will unfold as thus:  
+* At most 2 meetings per week (Mondays and Thursdays) will be held with the rest of the Writers team. This will be the time to evaluate the work progress, challenges and recommendations for the work.  
+* Documenting an iterface can take between 6-20 h depending on the complexity of the interface (number of methods and properties). _For example_, documenting [SVGPathElement interface](http://www.w3.org/TR/2011/REC-SVG11-20110816/paths.html#InterfaceSVGPathElement) will take far more time compared to the [SVGRectElement interface](http://www.w3.org/TR/2011/REC-SVG11-20110816/shapes.html#InterfaceSVGRectElement) which takes lesser time.
+* A complete list of interfaces to be documented will be provided before the kick-off (May 23, 2016) this will help have a complete walk throught the project.
 
-* till April 21 : Continue contributing to the project
 * April 22 - May 22 : Knowing the Mozilla in general and Writers' in particular communities
 * May 23 - August 23 : Documenting the SVG interfaces, writing sample code and reviewing the documentations  
+  1. Monday - Friday: 7hrs/day (2pm to 9pm)  
+  2. Saturday: 5hrs (8am to 1pm)
+**NB:** Time is UTC+1  
 
+PArticipa
 As part of the FOSS OPW internship, I will write report about my progress every two weeks, what I learned and what I plan to accomplish in the following week. I will commit to send interesting results to my mentor and other people involved. I will use IRC, Hangout or Skype, for help during the project.  
 
 _Will you have any other time commitments, such as school work, exams, research, another job, planned vacation, etc., between May 23 and August 23, 2016? Please provide exact dates for these commitments and the number of hours a week these commitments take._  
