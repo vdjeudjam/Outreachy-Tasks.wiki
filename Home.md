@@ -18,7 +18,7 @@ My objectives while applying to outreachy is to make an entry step into the open
 
 _Do you meet the eligibility requirements outlined at [outreachy eligibility](https://twitter.com/dverane) (if no, explain why not)?_  
 YES  
-## Education Status  
+### Education Status  
 Education complete
 School - University of Buea
 Major/concentration - B. Eng Computer Engineering/Networking Speciality
@@ -42,18 +42,20 @@ The most recent project i worked on consisted in standardizing Internet usage po
 # 2. Project and Schedule
 _What project(s) are you interested in (these can be in the same or different organizations)?_  
 SVG Reference Documentation - Mozilla  
+
 _Who is a possible mentor for the project you are most interested in?_  
 JEAN-YVES PERRIER   
+
 The project is will unfold as thus:  
-- At most 2 meetings per week (Mondays and Thursdays) will be held with the rest of the Writers team this to have a complete work experience.
-- Documenting an iterface can take between 6-20 h depending on the complexity of the interface (number of methods and properties)
-- A complete list of interfaces to be documented will be provided well before the kick-off (May 23, 2016) this will help have a complete walk throught the project.
+* At most 2 meetings per week (Mondays and Thursdays) will be held with the rest of the Writers team this to have a complete work experience.
+* Documenting an iterface can take between 6-20 h depending on the complexity of the interface (number of methods and properties)
+* A complete list of interfaces to be documented will be provided well before the kick-off (May 23, 2016) this will help have a complete walk throught the project.
 
-till April 21 : Continue contributing to the project
-April 22 - May 22 : Knowing the Mozilla in general and Writers' in particular communities
-May 23 - August 23 : Documenting the SVG interfaces, writing sample code and reviewing the documentations
+* till April 21 : Continue contributing to the project
+* April 22 - May 22 : Knowing the Mozilla in general and Writers' in particular communities
+* May 23 - August 23 : Documenting the SVG interfaces, writing sample code and reviewing the documentations  
 
-As part of the FOSS OPW internship, I will write report about my progress every two weeks, what I learned and what I plan to accomplish in the following week. I will commit to send interesting results to my mentor and other people involved. I will use IRC, Hangout or Skype, for help during the project.
+As part of the FOSS OPW internship, I will write report about my progress every two weeks, what I learned and what I plan to accomplish in the following week. I will commit to send interesting results to my mentor and other people involved. I will use IRC, Hangout or Skype, for help during the project.  
 
 _Will you have any other time commitments, such as school work, exams, research, another job, planned vacation, etc., between May 23 and August 23, 2016? Please provide exact dates for these commitments and the number of hours a week these commitments take._  
 YES, another job. Generally from 8am to 1pm (UTC+1) on Mondays to Fridays
